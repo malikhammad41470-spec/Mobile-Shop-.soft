@@ -1,0 +1,21 @@
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+error_log
+*.log
+
+# IDEs
+.vscode/
+.idea/
+nbproject/
+
+# Dependency directories (if any node_modules later)
+node_modules/
+vendor/
+
+# Temporary
+tmp/
+*.tmp

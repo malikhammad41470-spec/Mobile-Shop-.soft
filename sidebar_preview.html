@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sidebar Preview - RBAC Feature</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #0f172a;
+            color: #f8fafc;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: #6366f1;
+        }
+
+        .preview-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .preview-card {
+            background: #1e293b;
+            border-radius: 1rem;
+            padding: 1.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .preview-card h2 {
+            margin-top: 0;
+            color: #3b82f6;
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+        }
+
+        .sidebar-preview {
+            background: #1e293b;
+            border-radius: 0.5rem;
+            padding: 1rem;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .nav-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 0.75rem 1rem;
+            color: #94a3b8;
+            border-radius: 0.5rem;
+            margin-bottom: 0.25rem;
+            font-size: 0.9rem;
+        }
+
+        .nav-item i {
+            width: 20px;
+        }
+
+        .nav-item.active {
+            background: #6366f1;
+            color: #fff;
+        }
+
+        .nav-item.locked {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .separator {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            margin: 1rem 0;
+        }
+
+        .section-header {
+            padding: 0.5rem 1rem;
+            color: #94a3b8;
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            border-radius: 0.5rem;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+
+        .badge-success {
+            background: #10b981;
+            color: white;
+        }
+
+        .badge-warning {
+            background: #f59e0b;
+            color: white;
+        }
+
+        .badge-info {
+            background: #3b82f6;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1><i class="fas fa-user-shield"></i> Users & Roles Feature - Sidebar Preview</h1>
+
+        <div class="preview-grid">
+            <!-- Master Admin View -->
+            <div class="preview-card">
+                <h2><i class="fas fa-crown" style="color: #fbbf24;"></i> Master Admin View</h2>
+                <div class="sidebar-preview">
+                    <div class="nav-item active">
+                        <i class="fas fa-home"></i> Dashboard
+                    </div>
+                    <div class="nav-item">
+                        <i class="fas fa-box"></i> Product
+                    </div>
+                    <div class="nav-item">
+                        <i class="fas fa-cart-shopping"></i> Purchases
+                    </div>
+                    <div class="nav-item">
+                        <i class="fas fa-mobile-alt"></i> New Sales
+                    </div>
+                    <div class="nav-item">
+                        <i class="fas fa-retweet"></i> Used Sales
+                    </div>
+                    <div class="nav-item">
+                        <i class="fas fa-tools"></i> Repairs
+                    </div>
+                    <div class="nav-item">
+                        <i class="fas fa-truck"></i> Vendors
+                    </div>
+                    <div class="nav-item">
+                        <i class="fas fa-users"></i> Customers
+                    </div>
+
+                    <div class="separator"></div>
+                    <div class="section-header">
+                        <i class="fas fa-cog"></i> SETTINGS
+                    </div>
+
+                    <div class="nav-item" style="background: rgba(99, 102, 241, 0.1); border-left: 3px solid #6366f1;">
+                        <i class="fas fa-user-shield"></i> Users & Roles
+                    </div>
+                </div>
+                <p style="margin-top: 1rem; font-size: 0.85rem; color: #94a3b8;">
+                    <span class="badge badge-success">✓ Full Access</span> Can manage all users and permissions
+                </p>
+            </div>
+
+            <!-- Admin View -->
+            <div class="preview-card">
+                <h2><i class="fas fa-user-tie" style="color: #3b82f6;"></i> Admin View</h2>
+                <div class="sidebar-preview">
+                    <div class="nav-item active">
+                        <i class="fas fa-home"></i> Dashboard
+                    </div>
+                    <div class="nav-item">
+                        <i class="fas fa-box"></i> Product
+                    </div>
+                    <div class="nav-item">
+                        <i class="fas fa-cart-shopping"></i> Purchases
+                    </div>
+                    <div class="nav-item">
+                        <i class="fas fa-mobile-alt"></i> New Sales
+                    </div>
+                    <div class="nav-item">
+                        <i class="fas fa-retweet"></i> Used Sales
+                    </div>
+                    <div class="nav-item">
+                        <i class="fas fa-tools"></i> Repairs
+                    </div>
+                    <div class="nav-item">
+                        <i class="fas fa-truck"></i> Vendors
+                    </div>
+                    <div class="nav-item">
+                        <i class="fas fa-users"></i> Customers
+                    </div>
+
+                    <div class="separator"></div>
+                    <div class="section-header">
+                        <i class="fas fa-cog"></i> SETTINGS
+                    </div>
+
+                    <div class="nav-item locked">
+                        <i class="fas fa-lock"></i> Users & Roles
+                    </div>
+                </div>
+                <p style="margin-top: 1rem; font-size: 0.85rem; color: #94a3b8;">
+                    <span class="badge badge-warning">⚠ Locked</span> No permission to manage users
+                </p>
+            </div>
+
+            <!-- Staff View -->
+            <div class="preview-card">
+                <h2><i class="fas fa-user" style="color: #10b981;"></i> Staff View</h2>
+                <div class="sidebar-preview">
+                    <div class="nav-item active">
+                        <i class="fas fa-home"></i> Dashboard
+                    </div>
+                    <div class="nav-item">
+                        <i class="fas fa-mobile-alt"></i> New Sales
+                    </div>
+                    <div class="nav-item">
+                        <i class="fas fa-retweet"></i> Used Sales
+                    </div>
+                    <div class="nav-item">
+                        <i class="fas fa-tools"></i> Repairs
+                    </div>
+                    <div class="nav-item">
+                        <i class="fas fa-users"></i> Customers
+                    </div>
+
+                    <div class="separator"></div>
+                    <div class="section-header">
+                        <i class="fas fa-cog"></i> SETTINGS
+                    </div>
+
+                    <div class="nav-item locked">
+                        <i class="fas fa-lock"></i> Users & Roles
+                    </div>
+                </div>
+                <p style="margin-top: 1rem; font-size: 0.85rem; color: #94a3b8;">
+                    <span class="badge badge-info">ℹ Limited</span> Only sees permitted features
+                </p>
+            </div>
+        </div>
+
+        <div
+            style="margin-top: 3rem; padding: 2rem; background: #1e293b; border-radius: 1rem; border: 1px solid rgba(255,255,255,0.1);">
+            <h2 style="margin-top: 0; color: #6366f1;">✨ Key Features</h2>
+            <ul style="line-height: 2;">
+                <li><strong>Always Visible:</strong> "Users & Roles" appears in all user sidebars</li>
+                <li><strong>Visual Indicator:</strong> Lock icon shows when user lacks permission</li>
+                <li><strong>Settings Section:</strong> Clearly separated from operational features</li>
+                <li><strong>Disabled State:</strong> Non-admin users see it grayed out with tooltip</li>
+                <li><strong>Premium Icon:</strong> Shield icon indicates security/admin feature</li>
+            </ul>
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center; color: #94a3b8;">
+            <p>Login to see your personalized sidebar at: <a href="http://localhost/mobile_shop_software/"
+                    style="color: #3b82f6;">http://localhost/mobile_shop_software/</a></p>
+        </div>
+    </div>
+</body>
+
+</html>
